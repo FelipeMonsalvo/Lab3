@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AverageLibrary", "AverageLibrary\AverageLibrary.csproj", "{EB165ACB-6271-B758-09E5-1B82DD25D0AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB165ACB-6271-B758-09E5-1B82DD25D0AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB165ACB-6271-B758-09E5-1B82DD25D0AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB165ACB-6271-B758-09E5-1B82DD25D0AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB165ACB-6271-B758-09E5-1B82DD25D0AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB2BCBC4-F04E-4A25-B627-59CDCF8A8E9C}
+	EndGlobalSection
+EndGlobal
